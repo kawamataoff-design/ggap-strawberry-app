@@ -42,7 +42,7 @@ export const DEFAULT_MASTERS = {
   capacities: ['100', '250', '300', '500', '1000', '1', '2', '3', '5', '10', '15', '20'],
   units: ['本', '袋', '缶', '箱', 'mL', 'L', 'g', 'kg', 'パック', 'トレー', '分', '時間'],
   storages: ['農薬庫A', '農薬庫B', '肥料庫A', '液肥タンク'],
-  fields: ['1号ハウス', '2号ハウス', '3号ハウス', '育苗ハウス'],
+  fields: ['26圃場', '27圃場'],
   suppliers: ['JA', '農資材店', 'ネット購入'],
   varieties: [
     'とちおとめ',
@@ -125,7 +125,7 @@ export const DEFAULT_MASTERS = {
 };
 
 export const INITIAL_STATE = {
-  version: 2,
+  version: 3,
   farmName: 'イチゴ部門',
   sourceFileName: 'GLOBALGAP_栽培・農薬・肥料_管理台帳_イチゴ部門',
   masters: structuredClone(DEFAULT_MASTERS),
