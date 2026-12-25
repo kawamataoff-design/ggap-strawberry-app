@@ -100,7 +100,10 @@ class AppStore {
       };
       if ((parsed.version || 0) < 2) {
         merged.masters.varieties = [...DEFAULT_MASTERS.varieties];
-        merged.version = 2;
+      }
+      if ((parsed.version || 0) < 3) {
+        merged.masters.fields = [...DEFAULT_MASTERS.fields];
+        merged.version = 3;
       }
       return merged;
     } catch (e) {
