@@ -45,13 +45,8 @@ export const DEFAULT_MASTERS = {
   fields: ['1号ハウス', '2号ハウス', '3号ハウス', '育苗ハウス'],
   suppliers: ['JA', '農資材店', 'ネット購入'],
   varieties: [
-    '紅ほっぺ',
-    '章姫',
-    'よつぼし',
-    'かおり野',
-    'とちあいか',
-    'やよいひめ',
-    'その他'
+    'とちおとめ',
+    'やよいひめ'
   ],
   pestsAndGoals: [
     'うどんこ病',
@@ -130,7 +125,7 @@ export const DEFAULT_MASTERS = {
 };
 
 export const INITIAL_STATE = {
-  version: 1,
+  version: 2,
   farmName: 'イチゴ部門',
   sourceFileName: 'GLOBALGAP_栽培・農薬・肥料_管理台帳_イチゴ部門',
   masters: structuredClone(DEFAULT_MASTERS),
