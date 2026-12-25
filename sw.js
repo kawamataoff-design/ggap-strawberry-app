@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ggap-strawberry-v2';
+const CACHE_NAME = 'ggap-strawberry-v3';
 const ASSETS = [
   './',
   './index.html',
