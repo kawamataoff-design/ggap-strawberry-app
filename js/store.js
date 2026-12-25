@@ -98,7 +98,10 @@ class AppStore {
         materials: Array.isArray(parsed.materials) ? parsed.materials : [],
         stockTransactions: Array.isArray(parsed.stockTransactions) ? parsed.stockTransactions : []
       };
-      
+      if ((parsed.version || 0) < 2) {
+        merged.masters.varieties = [...DEFAULT_MASTERS.varieties];
+        merged.version = 2;
+      }
       return merged;
     } catch (e) {
       console.error('Failed to load state:', e);
